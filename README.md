@@ -2,7 +2,7 @@
 
 # How I Got Fortnite Running on Linux (Steam Deck LCD) Without Reinstalling My OS
 
-Running EndeavourOS on a Steam Deck LCD and wanted to play Fortnite without switching to CachyOS entirely. The trick: keep EndeavourOS as-is and add a *separate* CachyOS-signed boot entry just for Fortnite.
+Running EndeavourOS on a Steam Deck LCD and wanted to play Fortnite without switching to CachyOS entirely. The trick: keep EndeavourOS or whatever else linux you use as-is and add a *separate* CachyOS-signed boot entry just for Fortnite.
 
 ---
 
